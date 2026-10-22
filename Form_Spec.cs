@@ -864,7 +864,8 @@ namespace SpecPro
                 frm.gw = DGV_info.Rows[rowwgi].Cells["n_mortgage"].Value.ToString();
                 //Task9
                 frm.spec = DGV_info.Rows[rowwgi].Cells["spec"].Value.ToString();
-
+                //Task22
+                frm.start_gel = DGV_info.Rows[rowwgi].Cells["fee"].Value.ToString();
                 try
                 {
                     d0 = Convert.ToDateTime(DGV_info.Rows[rowwgi].Cells["dt_mortgage"].Value.ToString());
@@ -1690,7 +1691,7 @@ namespace SpecPro
                         frm.brw = "";
                     }
 
-                    frm.ah = DGV_info.Rows[rowwgi].Cells["price_usd"].Value.ToString();
+                    frm.ah = DGV_info.Rows[rowwgi].Cells["price_usd"].Value.ToString();                    
                     frm.ahn = DGV_info.Rows[rowwgi].Cells["price_usd"].Value.ToString();
                     frm.ahg = DGV_info.Rows[rowwgi].Cells["price_gel"].Value.ToString();
                     frm.ahgn = DGV_info.Rows[rowwgi].Cells["price_gel"].Value.ToString();
