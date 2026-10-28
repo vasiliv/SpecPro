@@ -866,6 +866,11 @@ namespace SpecPro
                 frm.spec = DGV_info.Rows[rowwgi].Cells["spec"].Value.ToString();
                 //Task22
                 frm.start_gel = DGV_info.Rows[rowwgi].Cells["fee"].Value.ToString();
+                //Task23
+                frm.status = DGV_info.Rows[rowwgi].Cells["stat"].Value.ToString();
+                frm.price1_gel = DGV_info.Rows[rowwgi].Cells["price1_gel"].Value.ToString();
+                frm.price2_gel = DGV_info.Rows[rowwgi].Cells["price2_gel"].Value.ToString();
+
                 try
                 {
                     d0 = Convert.ToDateTime(DGV_info.Rows[rowwgi].Cells["dt_mortgage"].Value.ToString());

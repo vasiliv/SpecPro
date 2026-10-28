@@ -37,6 +37,11 @@ namespace SpecPro
         public string ah = "";
         //Task22
         public string start_gel = "";
+        //Task23
+        public string status = "";
+        public string price1_gel = "";
+        public string price2_gel = "";
+
         public string ahg = "";
         public string dw = "";
         public string ew = "";
@@ -1047,11 +1052,25 @@ namespace SpecPro
                 TC1.AppendText("დაიწყება " + aucs + " " + aucts + " საათიდან და დასრულდება " + auce + " " + aucte + " საათზე" + (char)(10) + (char)(13));
                 TC1.AppendText("აუქციონის ჩატარების ადგილი: " + adg + (char)(10) + (char)(13));
                 TC1.AppendText("საფუძველი:  სასესხო დავალიანება " + (char)(10) + (char)(13));
-                
+
                 //TC1.AppendText("აუქციონის  საწყისი ფასი: " + ah + "  აშშ დოლარი და  " + ahg + "  ლარი" + (char)(10) + (char)(13));
                 //Task22 - აუქციონის  საწყისი ფასი: - უნდა წამოიღოს start_gel
-                TC1.AppendText("აუქციონის  საწყისი ფასი: " + start_gel + "  ლარი" + (char)(10) + (char)(13));
+                //TC1.AppendText("აუქციონის  საწყისი ფასი: " + start_gel + "  ლარი" + (char)(10) + (char)(13));
                 
+                //Task23
+                if (status == "eAuction")
+                {
+                    TC1.AppendText("აუქციონის  საწყისი ფასი: " + start_gel + "  ლარი" + (char)(10) + (char)(13));
+                }
+                else if (status == "eAuction II")
+                {
+                    TC1.AppendText("აუქციონის  საწყისი ფასი: " + price1_gel + "  ლარი" + (char)(10) + (char)(13));
+                }
+                else if (status == "eAuction III")
+                {
+                    TC1.AppendText("აუქციონის  საწყისი ფასი: " + price2_gel + "  ლარი" + (char)(10) + (char)(13));
+                }
+
                 TC1.AppendText("დამატებითი ინფორმაციისთვის მიმართეთ “" + dw + (char)(10) + (char)(13));
                 TC1.AppendText("გაგიმეორებთ, რომ  საჯარო აუქციონი " + (char)(13));
                 TC1.AppendText("დაიწყება " + aucs + " " + aucts + " საათიდან და დასრულდება " + auce + " " + aucte + " საათზე" + (char)(10) + (char)(13));
