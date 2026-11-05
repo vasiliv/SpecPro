@@ -867,10 +867,19 @@ namespace SpecPro
                 //Task22
                 frm.start_gel = DGV_info.Rows[rowwgi].Cells["fee"].Value.ToString();
                 //Task23
-                frm.status = DGV_info.Rows[rowwgi].Cells["stat"].Value.ToString();
+                frm.status = DGV_info.Rows[rowwgi].Cells["stat"].Value.ToString();                
                 frm.price1_gel = DGV_info.Rows[rowwgi].Cells["price1_gel"].Value.ToString();
                 frm.price2_gel = DGV_info.Rows[rowwgi].Cells["price2_gel"].Value.ToString();
-
+                //Task24                
+                if (DGV_info.Rows[rowwgi].Cells["dgg"].Value.ToString() == "YES")
+                {
+                    frm.vat = (ParseFeeForVat(DGV_info.Rows[rowwgi].Cells["sum_gel"].Value.ToString()) / 1.18m * 0.18m).ToString("0.00", CultureInfo.InvariantCulture);
+                }
+                else
+                {
+                    frm.vat = "0.00";
+                }
+                //Task24 finish
                 try
                 {
                     d0 = Convert.ToDateTime(DGV_info.Rows[rowwgi].Cells["dt_mortgage"].Value.ToString());
